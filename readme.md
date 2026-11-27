@@ -1,6 +1,6 @@
-# Calculatrice
-Mon premier projet avec git 
+#Calculatrice
+Mon premier projet avec Git
 
-##Fonctionnalitée
+##Fonctionnalités
 -Addition
 -Soustraction
